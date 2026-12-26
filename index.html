@@ -42,40 +42,51 @@
     <section class="hero-section has-jp-gutter" aria-labelledby="cover-heading">
       <span class="jp-vertical" lang="ja" aria-hidden="true">作品集</span>
       <div class="manga-panel cover-panel">
-        <div class="panel-screentone" aria-hidden="true"></div>
         <div class="cover-body">
           <div class="cover-top">
             <p class="cover-eyebrow" data-i18n="heroEyebrow">Volume 01</p>
             <span class="hanko-seal hanko-seal-solid" aria-hidden="true">RM</span>
           </div>
-          <h1 id="cover-heading" class="cover-title">Rodolfo Morelos</h1>
-          <p class="cover-role" data-i18n="heroRole">Software Engineer · Tier 3 Technical Support &amp; Indie Web Tools</p>
-          <p class="cover-intro" data-i18n="heroIntro">7 years building and supporting software with .NET, C#, and SQL Server. I create fast browser utilities and practical AI-assisted workflows. Bilingual in English and Spanish.</p>
-          <ul class="badge-list hero-badges">
-            <li class="badge" data-i18n="badgeBilingual">Bilingual EN/ES</li>
-            <li class="badge" data-i18n="badgeRemote">Remote</li>
-            <li class="badge">.NET · C# · SQL Server</li>
-          </ul>
-          <div class="actions hero-actions">
-            <a
-              class="btn btn-primary"
-              href="https://github.com/roddomr"
-              target="_blank"
-              rel="noopener noreferrer"
-            >GitHub</a>
-            <a
-              class="btn btn-secondary"
-              href="https://www.linkedin.com/in/rodolfomorelos/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >LinkedIn</a>
-            <a
-              class="btn btn-secondary"
-              href="https://ko-fi.com/rodolfomorelos"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Ko-fi</a>
+
+          <div class="cover-col-main">
+            <h1 id="cover-heading" class="cover-title">Rodolfo Morelos</h1>
+            <p class="cover-role" data-i18n="heroRole">Software Engineer · Tier 3 Technical Support &amp; Indie Web Tools</p>
+            <ul class="badge-list hero-badges">
+              <li class="badge" data-i18n="badgeBilingual">Bilingual EN/ES</li>
+              <li class="badge" data-i18n="badgeRemote">Remote</li>
+              <li class="badge">.NET · C# · SQL Server</li>
+            </ul>
+            <div class="actions hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/roddomr"
+                target="_blank"
+                rel="noopener noreferrer"
+              >GitHub</a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.linkedin.com/in/rodolfomorelos/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn</a>
+              <a
+                class="btn btn-secondary"
+                href="https://ko-fi.com/rodolfomorelos"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Ko-fi</a>
+            </div>
           </div>
+
+          <div class="cover-col-aside">
+            <p class="cover-intro" data-i18n="heroIntro">7 years building and supporting software with .NET, C#, and SQL Server. I create fast browser utilities and practical AI-assisted workflows. Bilingual in English and Spanish.</p>
+          </div>
+        </div>
+
+        <div class="cover-obi">
+          <span class="obi-vol" lang="ja" aria-hidden="true">第01巻</span>
+          <span class="obi-text" data-i18n="obiText">RODOLFO MORELOS · SOFTWARE ENGINEER &amp; INDIE WEB TOOLS</span>
+          <span class="obi-seal" aria-hidden="true">RM</span>
         </div>
       </div>
     </section>
@@ -83,7 +94,10 @@
     <section id="projects" class="section has-jp-gutter" aria-labelledby="projects-heading">
       <span class="jp-vertical" lang="ja" aria-hidden="true">第〇一話</span>
       <header class="chapter-header">
-        <span class="chapter-num" data-i18n="ch01Label">Ch. 01</span>
+        <span class="chapter-num-cell">
+          <span class="chapter-jp" lang="ja" aria-hidden="true">第01話 //</span>
+          <span class="chapter-num" data-i18n="ch01Label">Ch. 01</span>
+        </span>
         <h2 id="projects-heading" class="chapter-title">Quick Currency Converter</h2>
       </header>
 
@@ -116,7 +130,7 @@
             <ul class="feature-list">
               <li data-i18n="qccFeat1">Chrome Manifest V3 extension</li>
               <li data-i18n="qccFeat2">Instant conversion on hover or text selection</li>
-              <li data-i18n="qccFeat3">24-hour exchange-rate cache with offline fallback</li>
+              <li data-i18n="qccFeat3">Cached exchange rates (24–48h) with offline fallback</li>
               <li data-i18n="qccFeat4">English and Spanish support via chrome.i18n</li>
               <li data-i18n="qccFeat5">748 unit tests and 35 end-to-end tests</li>
             </ul>
@@ -256,35 +270,13 @@
       </article>
     </section>
 
-    <section id="amce" class="section has-jp-gutter" aria-labelledby="amce-heading">
+    <section id="up-next" class="section has-jp-gutter" aria-labelledby="up-next-heading">
       <span class="jp-vertical" lang="ja" aria-hidden="true">第〇二話</span>
       <header class="chapter-header">
-        <span class="chapter-num" data-i18n="ch02Label">Ch. 02</span>
-        <h2 id="amce-heading" class="chapter-title">Autonomous Minecraft Cloud Engine (AMCE)</h2>
-      </header>
-
-      <article class="manga-panel">
-        <div class="panel-screentone" aria-hidden="true"></div>
-        <div class="panel-body">
-          <div class="badge-list case-study-meta">
-            <span class="badge" data-i18n="amceBadgeCaseStudy">Case Study</span>
-            <span class="badge">Azure · Python · Node.js</span>
-          </div>
-          <p class="case-study-intro" data-i18n="amceIntro">A self-managing cloud server architecture built to eliminate idle compute costs while supporting cross-platform play and automated operations.</p>
-          <ul class="feature-list case-study-list">
-            <li data-i18n="amcePoint1">Stateless cloud architecture on an Azure VM (Ubuntu) with Azure Files.</li>
-            <li data-i18n="amcePoint2">Java/Bedrock cross-play with GeyserMC and Floodgate.</li>
-            <li data-i18n="amcePoint3">Automatic shutdown and start with Python (mcstatus), Azure Logic Apps, and the Discord API.</li>
-            <li data-i18n="amcePoint4">Automation agent in Node.js/Python using GPT-4o and ChromaDB.</li>
-          </ul>
-        </div>
-      </article>
-    </section>
-
-    <section id="up-next" class="section has-jp-gutter" aria-labelledby="up-next-heading">
-      <span class="jp-vertical" lang="ja" aria-hidden="true">第〇三話</span>
-      <header class="chapter-header">
-        <span class="chapter-num" data-i18n="ch03Label">Ch. 03</span>
+        <span class="chapter-num-cell">
+          <span class="chapter-jp" lang="ja" aria-hidden="true">第02話 //</span>
+          <span class="chapter-num" data-i18n="ch02Label">Ch. 02</span>
+        </span>
         <h2 id="up-next-heading" class="chapter-title" data-i18n="upNextHeading">Up Next</h2>
       </header>
 
@@ -316,13 +308,15 @@
     <section id="experience" class="section has-jp-gutter" aria-labelledby="experience-heading">
       <span class="jp-vertical" lang="ja" aria-hidden="true">人物紹介</span>
       <header class="chapter-header">
-        <span class="chapter-num" data-i18n="ch04Label">Ch. 04</span>
-        <h2 id="experience-heading" class="chapter-title" data-i18n="ch04Title">Character Profile — Experience &amp; Stack</h2>
+        <span class="chapter-num-cell">
+          <span class="chapter-jp" lang="ja" aria-hidden="true">第03話 //</span>
+          <span class="chapter-num" data-i18n="ch03Label">Ch. 03</span>
+        </span>
+        <h2 id="experience-heading" class="chapter-title" data-i18n="ch03Title">Character Profile — Experience &amp; Stack</h2>
       </header>
 
       <div class="manga-panel profile-sheet">
-        <div class="panel-screentone" aria-hidden="true"></div>
-        <div class="panel-body profile-grid">
+        <div class="profile-grid">
           <div class="profile-col">
             <h3 class="sheet-subheading" data-i18n="expHeading">Experience</h3>
             <div class="exp-list">
@@ -421,7 +415,6 @@
   </main>
 
   <footer class="site-footer">
-    <div class="screentone-strip screentone-strip-footer" aria-hidden="true"></div>
     <div class="container footer-inner">
       <ul class="footer-links" aria-label="Footer links" data-i18n-aria-label="footerAria">
         <li><a href="https://github.com/roddomr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
@@ -432,6 +425,7 @@
       </ul>
       <p class="footer-note" data-i18n="footerNote">&copy; 2026 Rodolfo Morelos &middot; No cookies or trackers.</p>
     </div>
+    <div class="screentone-strip screentone-strip-footer" aria-hidden="true"></div>
   </footer>
 </body>
 </html>

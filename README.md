@@ -2,21 +2,20 @@
 
 Static personal portfolio for **Rodolfo Morelos** hosted on GitHub Pages at <https://roddomr.github.io>.
 
-Built with pure vanilla HTML, CSS, and JavaScript in a light Japanese manga-editorial minimalist design — warm paper, crisp ink panel borders, subtle decorative screentone strips, a red hanko seal accent, and discreet vertical Japanese chapter labels. Zero frameworks, bundlers, build steps, analytics, trackers, cookies, or third-party CDNs. Includes an English/Spanish (EN/ES) language toggle persisted in `localStorage` and a static interactive preview for Quick Currency Converter.
+Built with pure vanilla HTML, CSS, and JavaScript in a **Manga puro (tankōbon)** printed-comic design — white printed-manga pages, bold 3px black ink panels, decorative screentone accents, a red obi band on the Volume 01 cover, black chapter banners with Japanese prefixes, and vertical Japanese gutter labels. Zero frameworks, bundlers, build steps, analytics, trackers, cookies, or third-party CDNs. Includes an English/Spanish (EN/ES) language toggle persisted in `localStorage` and a static interactive preview for Quick Currency Converter.
 
 ## Pages
 
-- `/` (`index.html`) — Cover panel ("Volume 01") and four chapters:
+- `/` (`index.html`) — Volume 01 cover panel (with red obi band) and three chapters:
   - **Ch. 01 — Quick Currency Converter**: Chrome extension spotlight with framed screenshot and interactive static-rate demo
-  - **Ch. 02 — Autonomous Minecraft Cloud Engine (AMCE)**: Cloud architecture and automation case study
-  - **Ch. 03 — Up Next**: Upcoming projects (`Personal Finance Dashboard`, `WhatsApp Seller Catalog`) and idea submission link
-  - **Ch. 04 — Character Profile — Experience & Stack**: Experience timeline, education, technical stack, off-the-clock interests, and links
+  - **Ch. 02 — Up Next**: Upcoming projects (`Personal Finance Dashboard`, `WhatsApp Seller Catalog`) and idea submission link
+  - **Ch. 03 — Character Profile — Experience & Stack**: Experience timeline, education, technical stack table, off-the-clock interests, and links
 - `/privacy/quick-currency-converter/` (`privacy/quick-currency-converter/index.html`) — Quick Currency Converter privacy policy (EN/ES)
 - `/support/` (`support/index.html`) — Support links and bug-report guidance (EN/ES)
 
 ## Shared Assets
 
-- `assets/styles.css` — Shared light manga-editorial stylesheet
+- `assets/styles.css` — Shared Manga puro stylesheet
 - `assets/i18n.js` — EN/ES dictionaries and language toggle logic
 - `assets/demo.js` — Interactive static-rate mini-demo for Quick Currency Converter (no network calls)
 - `assets/qcc-icon.png` — Quick Currency Converter icon

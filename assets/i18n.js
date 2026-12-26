@@ -28,6 +28,7 @@
       badgeBilingual: "Bilingual EN/ES",
       badgeRemote: "Remote",
       badgeOpenSource: "Open Source",
+      obiText: "RODOLFO MORELOS · SOFTWARE ENGINEER & INDIE WEB TOOLS",
 
       ch01Label: "Ch. 01",
       qccIconAlt: "Quick Currency Converter icon",
@@ -37,7 +38,7 @@
         "Highlight or hover over a price on any webpage to convert it instantly to your chosen currency.",
       qccFeat1: "Chrome Manifest V3 extension",
       qccFeat2: "Instant conversion on hover or text selection",
-      qccFeat3: "24-hour exchange-rate cache with offline fallback",
+      qccFeat3: "Cached exchange rates (24–48h) with offline fallback",
       qccFeat4: "English and Spanish support via chrome.i18n",
       qccFeat5: "748 unit tests and 35 end-to-end tests",
       qccHowHeading: "How it works",
@@ -54,18 +55,6 @@
       demoNote: "Example rates for this demo, not live rates.",
 
       ch02Label: "Ch. 02",
-      amceBadgeCaseStudy: "Case Study",
-      amceIntro:
-        "A self-managing cloud server architecture built to eliminate idle compute costs while supporting cross-platform play and automated operations.",
-      amcePoint1:
-        "Stateless cloud architecture on an Azure VM (Ubuntu) with Azure Files.",
-      amcePoint2: "Java/Bedrock cross-play with GeyserMC and Floodgate.",
-      amcePoint3:
-        "Automatic shutdown and start with Python (mcstatus), Azure Logic Apps, and the Discord API.",
-      amcePoint4:
-        "Automation agent in Node.js/Python using GPT-4o and ChromaDB.",
-
-      ch03Label: "Ch. 03",
       upNextHeading: "Up Next",
       upNextStatusDesign: "In design",
       upNextItem1Title: "Personal Finance Dashboard",
@@ -77,8 +66,8 @@
         "A lightweight storefront builder for small sellers sharing product lists over WhatsApp.",
       upNextCta: "Suggest an idea on GitHub",
 
-      ch04Label: "Ch. 04",
-      ch04Title: "Character Profile — Experience & Stack",
+      ch03Label: "Ch. 03",
+      ch03Title: "Character Profile — Experience & Stack",
       expHeading: "Experience",
       exp1Role: "Technical Support Engineer, PaaS (Tier 3)",
       exp1Meta: "Global B2B SaaS Platform · 2022–Present",
@@ -185,6 +174,7 @@
       badgeBilingual: "Bilingüe EN/ES",
       badgeRemote: "Remoto",
       badgeOpenSource: "Código abierto",
+      obiText: "RODOLFO MORELOS · INGENIERO DE SOFTWARE Y HERRAMIENTAS WEB",
 
       ch01Label: "Cap. 01",
       qccIconAlt: "Ícono de Quick Currency Converter",
@@ -194,7 +184,7 @@
         "Resalta o pasa el cursor sobre un precio en cualquier página web para convertirlo al instante a tu moneda elegida.",
       qccFeat1: "Extensión de Chrome con Manifest V3",
       qccFeat2: "Conversión instantánea al pasar el cursor o seleccionar texto",
-      qccFeat3: "Caché de tasas por 24 horas con respaldo sin conexión",
+      qccFeat3: "Tasas de cambio en caché (24–48 h) con respaldo sin conexión",
       qccFeat4: "Soporte en inglés y español mediante chrome.i18n",
       qccFeat5: "748 pruebas unitarias y 35 pruebas end-to-end",
       qccHowHeading: "Cómo funciona",
@@ -211,19 +201,6 @@
       demoNote: "Tasas de ejemplo para esta demo, no son tasas en vivo.",
 
       ch02Label: "Cap. 02",
-      amceBadgeCaseStudy: "Caso de estudio",
-      amceIntro:
-        "Arquitectura de servidor en la nube con gestión automática, diseñada para eliminar costos de cómputo inactivo y ofrecer juego multiplataforma y operaciones automatizadas.",
-      amcePoint1:
-        "Arquitectura en la nube sin estado en una máquina virtual de Azure (Ubuntu) con Azure Files.",
-      amcePoint2:
-        "Juego cruzado entre Java y Bedrock con GeyserMC y Floodgate.",
-      amcePoint3:
-        "Apagado y encendido automático con Python (mcstatus), Azure Logic Apps y la API de Discord.",
-      amcePoint4:
-        "Agente de automatización en Node.js/Python usando GPT-4o y ChromaDB.",
-
-      ch03Label: "Cap. 03",
       upNextHeading: "Próximamente",
       upNextStatusDesign: "En diseño",
       upNextItem1Title: "Panel de finanzas personales",
@@ -235,8 +212,8 @@
         "Un generador ligero de catálogos para pequeños vendedores que comparten listas de productos por WhatsApp.",
       upNextCta: "Sugerir una idea en GitHub",
 
-      ch04Label: "Cap. 04",
-      ch04Title: "Ficha de personaje — Experiencia y stack",
+      ch03Label: "Cap. 03",
+      ch03Title: "Ficha de personaje — Experiencia y stack",
       expHeading: "Experiencia",
       exp1Role: "Ingeniero de Soporte Técnico, PaaS (Tier 3)",
       exp1Meta: "Plataforma SaaS B2B global · 2022–Presente",
