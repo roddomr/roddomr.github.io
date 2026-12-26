@@ -7,7 +7,8 @@
     en: {
       skipToContent: "Skip to content",
       navAria: "Primary navigation",
-      navHome: "Home",
+      navProjects: "Projects",
+      navAbout: "About",
       navPrivacy: "Privacy",
       navSupport: "Support",
       langToggle: "Español",
@@ -19,17 +20,40 @@
       qccSupportLink: "Support",
 
       titleHome: "Rodolfo Morelos — Browser Extensions & Web Tools",
-      homeIntro: "I build browser extensions and small web tools.",
+      homeIntro:
+        "Hey, I'm Rodolfo. I build browser extensions and small web tools.",
+      badgeFree: "Free",
+      badgeOpenSource: "Open Source",
+      badgeNoTrackers: "No trackers",
       homeProjectsHeading: "Featured Project",
       qccIconAlt: "Quick Currency Converter icon",
+      qccBadgeChrome: "Chrome Extension",
       qccStatus: "In review on Chrome Web Store",
       qccDescription:
         "Highlight a currency amount on any webpage to convert it to your chosen currency.",
+      qccHowHeading: "How it works",
+      qccStep1: "Highlight a price or amount on any webpage.",
+      qccStep2: "The extension detects the currency and converts it.",
+      qccStep3: "See the result in your chosen currency.",
       qccGithubLink: "View on GitHub",
-      homeLinksHeading: "Links",
-      linkGithubDesc: "Code and open-source projects",
-      linkXDesc: "Updates and short notes",
-      linkKofiDesc: "Support my work",
+      qccScreenshotAlt:
+        "Quick Currency Converter extension showing an inline price conversion popup on a webpage",
+      demoTitle: "Interactive preview",
+      demoPriceLabel: "Sample price",
+      demoTargetLabel: "Convert to",
+      demoResultLabel: "Result",
+      demoNote: "Example rates for this demo, not live rates.",
+      upNextHeading: "Up next",
+      upNextBody:
+        "More browser extensions and small web tools are on the way — lightweight, open source, and free of trackers.",
+      upNextCta: "Suggest an idea on GitHub",
+      aboutHeading: "About",
+      aboutBody:
+        "I'm Rodolfo Morelos. I build focused browser extensions and small web tools meant to stay fast, open source, and respectful of your privacy — no accounts, cookies, or trackers.",
+      kofiHeading: "Support my work",
+      kofiBody:
+        "Everything here is free and open source. If a tool is useful to you, you can support future releases on Ko-fi.",
+      kofiCta: "Support on Ko-fi",
 
       titlePrivacy:
         "Privacy Policy — Quick Currency Converter | Rodolfo Morelos",
@@ -50,6 +74,9 @@
       privacyNetworkBefore: "The only external network call is",
       privacyNetworkAfter:
         "from the background service worker, sending only the 3-letter base currency code. Selected text, page URL, cookies, and personal identifiers are not sent. The provider may still receive standard request metadata such as IP address and User-Agent.",
+      privacyProviderTermsBefore: "The",
+      privacyProviderTermsLink: "ExchangeRate-API terms",
+      privacyProviderTermsAfter: "apply to that exchange-rate request.",
       privacyLocalHeading: "Local Processing & Scripts",
       privacyLocalItem1:
         "Selected page text is processed locally in the page and is not uploaded.",
@@ -76,7 +103,8 @@
     es: {
       skipToContent: "Ir al contenido",
       navAria: "Navegación principal",
-      navHome: "Inicio",
+      navProjects: "Proyectos",
+      navAbout: "Acerca de",
       navPrivacy: "Privacidad",
       navSupport: "Soporte",
       langToggle: "English",
@@ -90,17 +118,39 @@
       titleHome:
         "Rodolfo Morelos — Extensiones de navegador y herramientas web",
       homeIntro:
-        "Desarrollo extensiones de navegador y pequeñas herramientas web.",
+        "Hola, soy Rodolfo. Desarrollo extensiones de navegador y pequeñas herramientas web.",
+      badgeFree: "Gratis",
+      badgeOpenSource: "Código abierto",
+      badgeNoTrackers: "Sin rastreadores",
       homeProjectsHeading: "Proyecto destacado",
       qccIconAlt: "Ícono de Quick Currency Converter",
+      qccBadgeChrome: "Extensión de Chrome",
       qccStatus: "En revisión en Chrome Web Store",
       qccDescription:
         "Resalta un monto en cualquier página web para convertirlo a tu moneda elegida.",
+      qccHowHeading: "Cómo funciona",
+      qccStep1: "Resalta un precio o monto en cualquier página web.",
+      qccStep2: "La extensión detecta la moneda y la convierte.",
+      qccStep3: "Mira el resultado en tu moneda elegida.",
       qccGithubLink: "Ver en GitHub",
-      homeLinksHeading: "Enlaces",
-      linkGithubDesc: "Código y proyectos de código abierto",
-      linkXDesc: "Actualizaciones y notas breves",
-      linkKofiDesc: "Apoya mi trabajo",
+      qccScreenshotAlt:
+        "Extensión Quick Currency Converter mostrando un recuadro emergente con la conversión de precio en una página web",
+      demoTitle: "Vista previa interactiva",
+      demoPriceLabel: "Precio de ejemplo",
+      demoTargetLabel: "Convertir a",
+      demoResultLabel: "Resultado",
+      demoNote: "Tasas de ejemplo para esta demo, no son tasas en vivo.",
+      upNextHeading: "Próximamente",
+      upNextBody:
+        "Vienen más extensiones de navegador y pequeñas herramientas web: ligeras, de código abierto y sin rastreadores.",
+      upNextCta: "Sugerir una idea en GitHub",
+      aboutHeading: "Acerca de",
+      aboutBody:
+        "Soy Rodolfo Morelos. Desarrollo extensiones de navegador y pequeñas herramientas web pensadas para ser rápidas, de código abierto y respetuosas de tu privacidad: sin cuentas, cookies ni rastreadores.",
+      kofiHeading: "Apoya mi trabajo",
+      kofiBody:
+        "Todo aquí es gratis y de código abierto. Si alguna herramienta te resulta útil, puedes apoyar futuros lanzamientos en Ko-fi.",
+      kofiCta: "Apoyar en Ko-fi",
 
       titlePrivacy:
         "Política de privacidad — Quick Currency Converter | Rodolfo Morelos",
@@ -122,6 +172,10 @@
       privacyNetworkBefore: "La única llamada de red externa es",
       privacyNetworkAfter:
         "desde el service worker en segundo plano, enviando únicamente el código de 3 letras de la moneda base. No se envían el texto seleccionado, la URL de la página, las cookies ni identificadores personales. El proveedor aún puede recibir metadatos estándar de la solicitud, como la dirección IP y el User-Agent.",
+      privacyProviderTermsBefore: "Los",
+      privacyProviderTermsLink: "términos de ExchangeRate-API",
+      privacyProviderTermsAfter:
+        "se aplican a esa solicitud de tasas de cambio.",
       privacyLocalHeading: "Procesamiento local y scripts",
       privacyLocalItem1:
         "El texto seleccionado en la página se procesa localmente en la página y no se sube a ningún servidor.",
@@ -207,6 +261,14 @@
       if (Object.prototype.hasOwnProperty.call(dict, ariaKey)) {
         ariaEl.setAttribute("aria-label", dict[ariaKey]);
       }
+    }
+
+    try {
+      document.dispatchEvent(
+        new CustomEvent("site:langchange", { detail: { lang: safeLang } })
+      );
+    } catch (_) {
+      // Ignore if CustomEvent is unavailable
     }
 
     return safeLang;

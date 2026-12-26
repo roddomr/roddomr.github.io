@@ -16,8 +16,8 @@
       <a class="site-brand" href="/">Rodolfo Morelos</a>
       <div class="header-controls">
         <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria-label="navAria">
-          <a href="/" data-i18n="navHome">Home</a>
-          <a href="/privacy/quick-currency-converter/" aria-current="page" data-i18n="navPrivacy">Privacy</a>
+          <a href="/#projects" data-i18n="navProjects">Projects</a>
+          <a href="/#about" data-i18n="navAbout">About</a>
           <a href="/support/" data-i18n="navSupport">Support</a>
         </nav>
         <button
@@ -34,66 +34,78 @@
   </header>
 
   <main id="main-content" class="container">
-    <h1 data-i18n="privacyHeading">Privacy Policy — Quick Currency Converter</h1>
-    <p class="meta" data-i18n="privacyUpdated">Last updated: December 25, 2026</p>
+    <div class="prose-wrap">
+      <h1 data-i18n="privacyHeading">Privacy Policy — Quick Currency Converter</h1>
+      <p class="meta" data-i18n="privacyUpdated">Last updated: December 25, 2026</p>
 
-    <article class="prose-card">
-      <section class="prose-section">
-        <h2 data-i18n="privacyDataHeading">Data Collection</h2>
-        <p data-i18n="privacyDataBody">Quick Currency Converter does not collect, sell, or share personal data. There is no analytics, telemetry, advertising, or tracking.</p>
-      </section>
+      <article class="prose-card">
+        <section class="prose-section">
+          <h2 data-i18n="privacyDataHeading">Data Collection</h2>
+          <p data-i18n="privacyDataBody">Quick Currency Converter does not collect, sell, or share personal data. There is no analytics, telemetry, advertising, or tracking.</p>
+        </section>
 
-      <section class="prose-section">
-        <h2 data-i18n="privacyStorageHeading">Stored Data</h2>
-        <ul>
-          <li>
-            <strong data-i18n="privacySettingsLabel">Settings:</strong>
-            <span data-i18n="privacySettingsBefore">Your source and target currency (two 3-letter currency codes) are stored in</span>
-            <code>chrome.storage.sync</code>.
-          </li>
-          <li>
-            <strong data-i18n="privacyCacheLabel">Exchange-rate cache:</strong>
-            <span data-i18n="privacyCacheBefore">Cached exchange rates are stored locally in</span>
-            <code>chrome.storage.local</code>
-            <span data-i18n="privacyCacheAfter">(not synced). They are refreshed when the rate provider says the next update is due (capped at 48 hours, 24-hour fallback).</span>
-          </li>
-        </ul>
-      </section>
+        <section class="prose-section">
+          <h2 data-i18n="privacyStorageHeading">Stored Data</h2>
+          <ul>
+            <li>
+              <strong data-i18n="privacySettingsLabel">Settings:</strong>
+              <span data-i18n="privacySettingsBefore">Your source and target currency (two 3-letter currency codes) are stored in</span>
+              <code>chrome.storage.sync</code>.
+            </li>
+            <li>
+              <strong data-i18n="privacyCacheLabel">Exchange-rate cache:</strong>
+              <span data-i18n="privacyCacheBefore">Cached exchange rates are stored locally in</span>
+              <code>chrome.storage.local</code>
+              <span data-i18n="privacyCacheAfter">(not synced). They are refreshed when the rate provider says the next update is due (capped at 48 hours, 24-hour fallback).</span>
+            </li>
+          </ul>
+        </section>
 
-      <section class="prose-section">
-        <h2 data-i18n="privacyNetworkHeading">External Network Requests</h2>
-        <p>
-          <span data-i18n="privacyNetworkBefore">The only external network call is</span>
-          <code>GET https://open.er-api.com/v6/latest/{currency}</code>
-          <span data-i18n="privacyNetworkAfter">from the background service worker, sending only the 3-letter base currency code. Selected text, page URL, cookies, and personal identifiers are not sent. The provider may still receive standard request metadata such as IP address and User-Agent.</span>
-        </p>
-      </section>
+        <section class="prose-section">
+          <h2 data-i18n="privacyNetworkHeading">External Network Requests</h2>
+          <p>
+            <span data-i18n="privacyNetworkBefore">The only external network call is</span>
+            <code>GET https://open.er-api.com/v6/latest/{currency}</code>
+            <span data-i18n="privacyNetworkAfter">from the background service worker, sending only the 3-letter base currency code. Selected text, page URL, cookies, and personal identifiers are not sent. The provider may still receive standard request metadata such as IP address and User-Agent.</span>
+          </p>
+          <p>
+            <span data-i18n="privacyProviderTermsBefore">The</span>
+            <a
+              href="https://www.exchangerate-api.com/terms"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="privacyProviderTermsLink"
+            >ExchangeRate-API terms</a>
+            <span data-i18n="privacyProviderTermsAfter">apply to that exchange-rate request.</span>
+          </p>
+        </section>
 
-      <section class="prose-section">
-        <h2 data-i18n="privacyLocalHeading">Local Processing &amp; Scripts</h2>
-        <ul>
-          <li data-i18n="privacyLocalItem1">Selected page text is processed locally in the page and is not uploaded.</li>
-          <li data-i18n="privacyLocalItem2">No remote scripts are loaded or executed.</li>
-        </ul>
-      </section>
+        <section class="prose-section">
+          <h2 data-i18n="privacyLocalHeading">Local Processing &amp; Scripts</h2>
+          <ul>
+            <li data-i18n="privacyLocalItem1">Selected page text is processed locally in the page and is not uploaded.</li>
+            <li data-i18n="privacyLocalItem2">No remote scripts are loaded or executed.</li>
+          </ul>
+        </section>
 
-      <section class="prose-section">
-        <h2 data-i18n="privacyContactHeading">Contact</h2>
-        <p>
-          <span data-i18n="privacyContactBefore">For questions about this privacy policy, open an issue on</span>
-          <a
-            href="https://github.com/roddomr/quick-currency-converter/issues"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-i18n="privacyContactLink"
-          >GitHub Issues</a>.
-        </p>
-      </section>
-    </article>
+        <section class="prose-section">
+          <h2 data-i18n="privacyContactHeading">Contact</h2>
+          <p>
+            <span data-i18n="privacyContactBefore">For questions about this privacy policy, open an issue on</span>
+            <a
+              href="https://github.com/roddomr/quick-currency-converter/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="privacyContactLink"
+            >GitHub Issues</a>.
+          </p>
+        </section>
+      </article>
 
-    <div class="actions page-nav-actions">
-      <a class="btn btn-secondary" href="/" data-i18n="backHome">&larr; Back to Home</a>
-      <a class="btn btn-secondary" href="/support/" data-i18n="qccSupportLink">Support</a>
+      <div class="actions page-nav-actions">
+        <a class="btn btn-secondary" href="/" data-i18n="backHome">&larr; Back to Home</a>
+        <a class="btn btn-secondary" href="/support/" data-i18n="qccSupportLink">Support</a>
+      </div>
     </div>
   </main>
 
@@ -101,10 +113,9 @@
     <div class="container footer-inner">
       <ul class="footer-links" aria-label="Footer links" data-i18n-aria-label="footerAria">
         <li><a href="https://github.com/roddomr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://x.com/tacoweyyy" target="_blank" rel="noopener noreferrer">X</a></li>
         <li><a href="https://ko-fi.com/rodolfomorelos" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
-        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
         <li><a href="/support/" data-i18n="navSupport">Support</a></li>
+        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
       </ul>
       <p class="footer-note" data-i18n="footerNote">&copy; 2026 Rodolfo Morelos &middot; No cookies or trackers.</p>
     </div>
