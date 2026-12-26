@@ -28,7 +28,6 @@
       qccGithubLink: "View on GitHub",
       homeLinksHeading: "Links",
       linkGithubDesc: "Code and open-source projects",
-      linkXDesc: "Updates and short notes",
       linkKofiDesc: "Support my work",
 
       titlePrivacy:
@@ -99,7 +98,6 @@
       qccGithubLink: "Ver en GitHub",
       homeLinksHeading: "Enlaces",
       linkGithubDesc: "Código y proyectos de código abierto",
-      linkXDesc: "Actualizaciones y notas breves",
       linkKofiDesc: "Apoya mi trabajo",
 
       titlePrivacy:
