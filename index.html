@@ -3,21 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n-title="titleHome">Rodolfo Morelos — Browser Extensions &amp; Web Tools</title>
+  <title data-i18n-title="titleHome">Rodolfo Morelos — Software Engineer &amp; Indie Web Tools</title>
   <link rel="icon" type="image/png" href="/assets/favicon.png">
   <link rel="stylesheet" href="/assets/styles.css">
   <script src="/assets/i18n.js" defer></script>
+  <script src="/assets/demo.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
 
   <header class="site-header">
+    <div class="screentone-strip" aria-hidden="true"></div>
     <div class="container header-inner">
-      <a class="site-brand" href="/">Rodolfo Morelos</a>
+      <a class="site-brand" href="/">
+        <span class="hanko-seal" aria-hidden="true">RM</span>
+        <span>Rodolfo Morelos</span>
+      </a>
       <div class="header-controls">
         <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria-label="navAria">
-          <a href="/" aria-current="page" data-i18n="navHome">Home</a>
-          <a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#experience" data-i18n="navProfile">Profile</a>
           <a href="/support/" data-i18n="navSupport">Support</a>
         </nav>
         <button
@@ -34,82 +39,377 @@
   </header>
 
   <main id="main-content" class="container">
-    <section class="hero">
-      <h1>Rodolfo Morelos</h1>
-      <p class="lead" data-i18n="homeIntro">I build browser extensions and small web tools.</p>
-    </section>
+    <section class="hero-section has-jp-gutter" aria-labelledby="cover-heading">
+      <span class="jp-vertical" lang="ja" aria-hidden="true">作品集</span>
+      <div class="manga-panel cover-panel">
+        <div class="cover-body">
+          <div class="cover-top">
+            <p class="cover-eyebrow" data-i18n="heroEyebrow">Volume 01</p>
+            <span class="hanko-seal hanko-seal-solid" aria-hidden="true">RM</span>
+          </div>
 
-    <section class="section" aria-labelledby="projects-heading">
-      <h2 id="projects-heading" class="section-label" data-i18n="homeProjectsHeading">Featured Project</h2>
-      <article class="card">
-        <div class="project-header">
-          <img
-            src="/assets/qcc-icon.png"
-            alt="Quick Currency Converter icon"
-            width="56"
-            height="56"
-            class="project-icon"
-            data-i18n-alt="qccIconAlt"
-          >
-          <div class="project-meta">
-            <h3>Quick Currency Converter</h3>
-            <!-- Swap this span for a Chrome Web Store link once published -->
-            <span class="status" data-i18n="qccStatus">In review on Chrome Web Store</span>
+          <div class="cover-col-main">
+            <h1 id="cover-heading" class="cover-title">Rodolfo Morelos</h1>
+            <p class="cover-role" data-i18n="heroRole">Software Engineer · Tier 3 Technical Support &amp; Indie Web Tools</p>
+            <ul class="badge-list hero-badges">
+              <li class="badge" data-i18n="badgeBilingual">Bilingual EN/ES</li>
+              <li class="badge" data-i18n="badgeRemote">Remote</li>
+              <li class="badge">.NET · C# · SQL Server</li>
+            </ul>
+            <div class="actions hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/roddomr"
+                target="_blank"
+                rel="noopener noreferrer"
+              >GitHub</a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.linkedin.com/in/rodolfomorelos/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn</a>
+              <a
+                class="btn btn-secondary"
+                href="https://ko-fi.com/rodolfomorelos"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Ko-fi</a>
+            </div>
+          </div>
+
+          <div class="cover-col-aside">
+            <p class="cover-intro" data-i18n="heroIntro">7 years building and supporting software with .NET, C#, and SQL Server. I create fast browser utilities and practical AI-assisted workflows. Bilingual in English and Spanish.</p>
           </div>
         </div>
-        <p class="project-description" data-i18n="qccDescription">Highlight a currency amount on any webpage to convert it to your chosen currency.</p>
-        <div class="actions">
-          <a
-            class="btn btn-primary"
-            href="https://github.com/roddomr/quick-currency-converter"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-i18n="qccGithubLink"
-          >View on GitHub</a>
-          <a
-            class="btn btn-secondary"
-            href="/privacy/quick-currency-converter/"
-            data-i18n="qccPrivacyLink"
-          >Privacy Policy</a>
-          <a
-            class="btn btn-secondary"
-            href="/support/"
-            data-i18n="qccSupportLink"
-          >Support</a>
+
+        <div class="cover-obi">
+          <span class="obi-vol" lang="ja" aria-hidden="true">第01巻</span>
+          <span class="obi-text" data-i18n="obiText">RODOLFO MORELOS · SOFTWARE ENGINEER &amp; INDIE WEB TOOLS</span>
+          <span class="obi-seal" aria-hidden="true">RM</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section has-jp-gutter" aria-labelledby="projects-heading">
+      <span class="jp-vertical" lang="ja" aria-hidden="true">第〇一話</span>
+      <header class="chapter-header">
+        <span class="chapter-num-cell">
+          <span class="chapter-jp" lang="ja" aria-hidden="true">第01話 //</span>
+          <span class="chapter-num" data-i18n="ch01Label">Ch. 01</span>
+        </span>
+        <h2 id="projects-heading" class="chapter-title">Quick Currency Converter</h2>
+      </header>
+
+      <article class="manga-panel">
+        <div class="panel-screentone" aria-hidden="true"></div>
+        <div class="panel-body spotlight-grid">
+          <div class="spotlight-info">
+            <div class="project-header">
+              <img
+                src="/assets/qcc-icon.png"
+                alt="Quick Currency Converter icon"
+                width="52"
+                height="52"
+                class="project-icon"
+                data-i18n-alt="qccIconAlt"
+              >
+              <div class="project-meta">
+                <h3>Quick Currency Converter</h3>
+                <div class="badge-list project-badges">
+                  <span class="badge" data-i18n="qccBadgeChrome">Chrome Extension (Manifest V3)</span>
+                  <span class="badge" data-i18n="badgeOpenSource">Open Source</span>
+                  <!-- Swap this span for a Chrome Web Store link once published -->
+                  <span class="status" data-i18n="qccStatus">In review on Chrome Web Store</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="project-description" data-i18n="qccDescription">Highlight or hover over a price on any webpage to convert it instantly to your chosen currency.</p>
+
+            <ul class="feature-list">
+              <li data-i18n="qccFeat1">Chrome Manifest V3 extension</li>
+              <li data-i18n="qccFeat2">Instant conversion on hover or text selection</li>
+              <li data-i18n="qccFeat3">Cached exchange rates (24–48h) with offline fallback</li>
+              <li data-i18n="qccFeat4">English and Spanish support via chrome.i18n</li>
+              <li data-i18n="qccFeat5">748 unit tests and 35 end-to-end tests</li>
+            </ul>
+
+            <div class="steps-block">
+              <h4 class="steps-heading" data-i18n="qccHowHeading">How it works</h4>
+              <ol class="steps-list">
+                <li data-i18n="qccStep1">Highlight a price or amount on any webpage.</li>
+                <li data-i18n="qccStep2">The extension detects the currency and converts it.</li>
+                <li data-i18n="qccStep3">See the result in your chosen currency.</li>
+              </ol>
+            </div>
+
+            <div class="actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/roddomr/quick-currency-converter"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="qccGithubLink"
+              >View on GitHub</a>
+              <a
+                class="btn btn-secondary"
+                href="/privacy/quick-currency-converter/"
+                data-i18n="qccPrivacyLink"
+              >Privacy Policy</a>
+              <a
+                class="btn btn-secondary"
+                href="/support/"
+                data-i18n="qccSupportLink"
+              >Support</a>
+            </div>
+          </div>
+
+          <div class="spotlight-visual">
+            <figure class="panel-frame">
+              <div class="frame-bar" aria-hidden="true">
+                <span class="frame-ticks">
+                  <span class="frame-tick frame-tick-accent"></span>
+                  <span class="frame-tick"></span>
+                  <span class="frame-tick"></span>
+                </span>
+                <span class="frame-caption">quick-currency-converter</span>
+              </div>
+              <div class="frame-viewport">
+                <img
+                  src="/assets/qcc-screenshot.png"
+                  alt="Quick Currency Converter extension showing an inline price conversion popup on a webpage"
+                  width="1280"
+                  height="800"
+                  class="frame-screenshot"
+                  data-i18n-alt="qccScreenshotAlt"
+                >
+              </div>
+            </figure>
+
+            <div id="qcc-demo" class="demo-card">
+              <p class="demo-title" data-i18n="demoTitle">Interactive preview</p>
+
+              <div class="demo-group">
+                <span class="demo-label" id="demo-price-label" data-i18n="demoPriceLabel">Sample price</span>
+                <div class="demo-buttons" role="group" aria-labelledby="demo-price-label">
+                  <button
+                    type="button"
+                    class="demo-btn demo-price"
+                    data-demo-price
+                    data-amount="49.99"
+                    data-currency="USD"
+                    aria-pressed="true"
+                  >$49.99 USD</button>
+                  <button
+                    type="button"
+                    class="demo-btn demo-price"
+                    data-demo-price
+                    data-amount="29.90"
+                    data-currency="EUR"
+                    aria-pressed="false"
+                  >&euro;29.90 EUR</button>
+                  <button
+                    type="button"
+                    class="demo-btn demo-price"
+                    data-demo-price
+                    data-amount="19.50"
+                    data-currency="GBP"
+                    aria-pressed="false"
+                  >&pound;19.50 GBP</button>
+                  <button
+                    type="button"
+                    class="demo-btn demo-price"
+                    data-demo-price
+                    data-amount="4500"
+                    data-currency="JPY"
+                    aria-pressed="false"
+                  >&yen;4,500 JPY</button>
+                </div>
+              </div>
+
+              <div class="demo-group">
+                <span class="demo-label" id="demo-target-label" data-i18n="demoTargetLabel">Convert to</span>
+                <div class="demo-buttons" role="group" aria-labelledby="demo-target-label">
+                  <button
+                    type="button"
+                    class="demo-btn demo-target"
+                    data-demo-target="MXN"
+                    aria-pressed="true"
+                  >MXN</button>
+                  <button
+                    type="button"
+                    class="demo-btn demo-target"
+                    data-demo-target="USD"
+                    aria-pressed="false"
+                  >USD</button>
+                  <button
+                    type="button"
+                    class="demo-btn demo-target"
+                    data-demo-target="EUR"
+                    aria-pressed="false"
+                  >EUR</button>
+                  <button
+                    type="button"
+                    class="demo-btn demo-target"
+                    data-demo-target="GBP"
+                    aria-pressed="false"
+                  >GBP</button>
+                </div>
+              </div>
+
+              <div class="demo-result-box">
+                <span class="demo-label" data-i18n="demoResultLabel">Result</span>
+                <p id="demo-output" class="demo-output" aria-live="polite">$49.99 USD &approx; $892.32 MXN</p>
+              </div>
+
+              <p id="demo-note" class="demo-note" data-i18n="demoNote">Example rates for this demo, not live rates.</p>
+            </div>
+          </div>
         </div>
       </article>
     </section>
 
-    <section class="section" aria-labelledby="links-heading">
-      <h2 id="links-heading" class="section-label" data-i18n="homeLinksHeading">Links</h2>
-      <div class="link-grid">
+    <section id="up-next" class="section has-jp-gutter" aria-labelledby="up-next-heading">
+      <span class="jp-vertical" lang="ja" aria-hidden="true">第〇二話</span>
+      <header class="chapter-header">
+        <span class="chapter-num-cell">
+          <span class="chapter-jp" lang="ja" aria-hidden="true">第02話 //</span>
+          <span class="chapter-num" data-i18n="ch02Label">Ch. 02</span>
+        </span>
+        <h2 id="up-next-heading" class="chapter-title" data-i18n="upNextHeading">Up Next</h2>
+      </header>
+
+      <div class="up-next-grid">
+        <article class="manga-panel mini-panel">
+          <span class="status" data-i18n="upNextStatusDesign">In design</span>
+          <h3 class="mini-panel-title" data-i18n="upNextItem1Title">Personal Finance Dashboard</h3>
+          <p class="mini-panel-body" data-i18n="upNextItem1Body">A clean, local-first web tool for tracking budgets, expenses, and recurring bills.</p>
+        </article>
+
+        <article class="manga-panel mini-panel">
+          <span class="badge" data-i18n="upNextStatusQueued">Queued</span>
+          <h3 class="mini-panel-title" data-i18n="upNextItem2Title">WhatsApp Seller Catalog</h3>
+          <p class="mini-panel-body" data-i18n="upNextItem2Body">A lightweight storefront builder for small sellers sharing product lists over WhatsApp.</p>
+        </article>
+      </div>
+
+      <div class="up-next-cta-row">
         <a
-          class="link-card"
-          href="https://github.com/roddomr"
+          class="btn btn-secondary"
+          href="https://github.com/roddomr/quick-currency-converter/issues"
           target="_blank"
           rel="noopener noreferrer"
-        >
-          <span class="link-card-title">GitHub</span>
-          <span class="link-card-desc" data-i18n="linkGithubDesc">Code and open-source projects</span>
-        </a>
-        <a
-          class="link-card"
-          href="https://x.com/tacoweyyy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="link-card-title">X</span>
-          <span class="link-card-desc" data-i18n="linkXDesc">Updates and short notes</span>
-        </a>
-        <a
-          class="link-card"
-          href="https://ko-fi.com/rodolfomorelos"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="link-card-title">Ko-fi</span>
-          <span class="link-card-desc" data-i18n="linkKofiDesc">Support my work</span>
-        </a>
+          data-i18n="upNextCta"
+        >Suggest an idea on GitHub</a>
+      </div>
+    </section>
+
+    <section id="experience" class="section has-jp-gutter" aria-labelledby="experience-heading">
+      <span class="jp-vertical" lang="ja" aria-hidden="true">人物紹介</span>
+      <header class="chapter-header">
+        <span class="chapter-num-cell">
+          <span class="chapter-jp" lang="ja" aria-hidden="true">第03話 //</span>
+          <span class="chapter-num" data-i18n="ch03Label">Ch. 03</span>
+        </span>
+        <h2 id="experience-heading" class="chapter-title" data-i18n="ch03Title">Character Profile — Experience &amp; Stack</h2>
+      </header>
+
+      <div class="manga-panel profile-sheet">
+        <div class="profile-grid">
+          <div class="profile-col">
+            <h3 class="sheet-subheading" data-i18n="expHeading">Experience</h3>
+            <div class="exp-list">
+              <article class="exp-item">
+                <h4 class="exp-role" data-i18n="exp1Role">Technical Support Engineer, PaaS (Tier 3)</h4>
+                <p class="exp-meta" data-i18n="exp1Meta">Global B2B SaaS Platform · 2022–Present</p>
+                <ul class="exp-bullets">
+                  <li data-i18n="exp1Bullet1">2,700+ support tickets resolved.</li>
+                  <li data-i18n="exp1Bullet2">3.9/4 customer satisfaction (15 of 16 top scores).</li>
+                  <li data-i18n="exp1Bullet3">463 Azure DevOps work items, including 148 defects and bugs documented for engineering.</li>
+                  <li data-i18n="exp1Bullet4">AI-assisted troubleshooting guides and Claude Code workflows that reduced team resolution time by 15%.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <h4 class="exp-role" data-i18n="exp2Role">Backend Developer</h4>
+                <p class="exp-meta" data-i18n="exp2Meta">Oil &amp; Gas Financial Systems · 2019–2021</p>
+                <ul class="exp-bullets">
+                  <li data-i18n="exp2Bullet1">Optimized SQL Server queries and EPPlus Excel exports, cutting report generation from hours to seconds.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <h4 class="exp-role" data-i18n="exp3Role">Fullstack Developer</h4>
+                <p class="exp-meta" data-i18n="exp3Meta">Real Estate Web Platform · 2018</p>
+                <ul class="exp-bullets">
+                  <li data-i18n="exp3Bullet1">Rental-request workflows and a landing page with .NET MVC, SQL Server, HTML, CSS, and JavaScript.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="edu-block">
+              <h3 class="sheet-subheading" data-i18n="eduHeading">Education</h3>
+              <p class="edu-degree" data-i18n="eduDegree">B.S. in Software Engineering</p>
+              <p class="edu-school">Universidad Autónoma del Carmen · 2013–2018</p>
+            </div>
+          </div>
+
+          <div class="profile-col">
+            <h3 class="sheet-subheading" data-i18n="stackHeading">Stack &amp; Stats</h3>
+            <div class="stat-groups">
+              <div class="stat-group">
+                <h4 class="stat-label" data-i18n="stackSupportHeading">Support &amp; APIs</h4>
+                <p class="stat-items" data-i18n="stackSupportItems">Tier 2/3 Support · Root Cause Analysis · REST APIs · Postman · Swagger · Azure DevOps</p>
+              </div>
+
+              <div class="stat-group">
+                <h4 class="stat-label" data-i18n="stackBackendHeading">Backend &amp; Data</h4>
+                <p class="stat-items">C# · .NET · SQL Server</p>
+              </div>
+
+              <div class="stat-group">
+                <h4 class="stat-label" data-i18n="stackWebHeading">Web &amp; Cloud</h4>
+                <p class="stat-items" data-i18n="stackWebItems">JavaScript · HTML · CSS · Chrome Extensions (Manifest V3) · Azure · Linux · Python · Node.js · Playwright · GitHub Actions</p>
+              </div>
+
+              <div class="stat-group">
+                <h4 class="stat-label" data-i18n="stackAiHeading">AI Workflows</h4>
+                <p class="stat-items" data-i18n="stackAiItems">Cursor · Claude Code · Personal projects: custom agents and automations with Grok Bot</p>
+              </div>
+            </div>
+
+            <div class="off-clock-block">
+              <h3 class="sheet-subheading" data-i18n="offClockHeading">Off the Clock</h3>
+              <p class="off-clock-body" data-i18n="offClockBody">Anime &amp; manga, Fatal Fury, and Riftbound.</p>
+            </div>
+
+            <div class="profile-connect">
+              <h3 class="sheet-subheading" data-i18n="kofiHeading">Connect &amp; Support</h3>
+              <p class="profile-connect-body" data-i18n="kofiBody">All tools here are free and open source. If one saves you time, you can support future releases on Ko-fi.</p>
+              <div class="actions">
+                <a
+                  class="btn btn-secondary"
+                  href="https://github.com/roddomr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >GitHub</a>
+                <a
+                  class="btn btn-secondary"
+                  href="https://www.linkedin.com/in/rodolfomorelos/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >LinkedIn</a>
+                <a
+                  class="btn btn-primary"
+                  href="https://ko-fi.com/rodolfomorelos"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Ko-fi</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -118,13 +418,14 @@
     <div class="container footer-inner">
       <ul class="footer-links" aria-label="Footer links" data-i18n-aria-label="footerAria">
         <li><a href="https://github.com/roddomr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://x.com/tacoweyyy" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://www.linkedin.com/in/rodolfomorelos/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         <li><a href="https://ko-fi.com/rodolfomorelos" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
-        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
         <li><a href="/support/" data-i18n="navSupport">Support</a></li>
+        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
       </ul>
       <p class="footer-note" data-i18n="footerNote">&copy; 2026 Rodolfo Morelos &middot; No cookies or trackers.</p>
     </div>
+    <div class="screentone-strip screentone-strip-footer" aria-hidden="true"></div>
   </footer>
 </body>
 </html>

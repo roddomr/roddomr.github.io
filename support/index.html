@@ -12,12 +12,16 @@
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
 
   <header class="site-header">
+    <div class="screentone-strip" aria-hidden="true"></div>
     <div class="container header-inner">
-      <a class="site-brand" href="/">Rodolfo Morelos</a>
+      <a class="site-brand" href="/">
+        <span class="hanko-seal" aria-hidden="true">RM</span>
+        <span>Rodolfo Morelos</span>
+      </a>
       <div class="header-controls">
         <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria-label="navAria">
-          <a href="/" data-i18n="navHome">Home</a>
-          <a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a>
+          <a href="/#projects" data-i18n="navProjects">Projects</a>
+          <a href="/#experience" data-i18n="navProfile">Profile</a>
           <a href="/support/" aria-current="page" data-i18n="navSupport">Support</a>
         </nav>
         <button
@@ -34,38 +38,45 @@
   </header>
 
   <main id="main-content" class="container">
-    <h1 data-i18n="supportHeading">Support</h1>
-    <p class="lead meta" data-i18n="supportIntro">For bugs, questions, and feature requests for Quick Currency Converter, please use GitHub Issues.</p>
+    <div class="prose-wrap">
+      <header class="page-banner">
+        <h1 class="page-banner-title" data-i18n="supportHeading">Support</h1>
+      </header>
+      <p class="lead meta" data-i18n="supportIntro">For bugs, questions, and feature requests for Quick Currency Converter, please use GitHub Issues.</p>
 
-    <article class="prose-card">
-      <section class="prose-section">
-        <h2 data-i18n="supportIssuesHeading">GitHub Issues</h2>
-        <p data-i18n="supportIssuesBody">Report bugs, ask questions, or suggest new features on the Quick Currency Converter issues tracker.</p>
-        <div class="actions">
-          <a
-            class="btn btn-primary"
-            href="https://github.com/roddomr/quick-currency-converter/issues"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-i18n="supportIssuesCta"
-          >Open GitHub Issues</a>
+      <article class="manga-panel prose-card">
+        <div class="panel-screentone" aria-hidden="true"></div>
+        <div class="prose-body">
+          <section class="prose-section">
+            <h2 data-i18n="supportIssuesHeading">GitHub Issues</h2>
+            <p data-i18n="supportIssuesBody">Report bugs, ask questions, or suggest new features on the Quick Currency Converter issues tracker.</p>
+            <div class="actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/roddomr/quick-currency-converter/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="supportIssuesCta"
+              >Open GitHub Issues</a>
+            </div>
+          </section>
+
+          <section class="prose-section">
+            <h2 data-i18n="supportBugHeading">Bug-Report Guidance</h2>
+            <p data-i18n="supportBugIntro">When reporting a bug, please include:</p>
+            <ul>
+              <li data-i18n="supportBugItem1">Your browser and extension version.</li>
+              <li data-i18n="supportBugItem2">The steps to reproduce the issue.</li>
+              <li data-i18n="supportBugItem3">An example page or currency amount.</li>
+            </ul>
+          </section>
         </div>
-      </section>
+      </article>
 
-      <section class="prose-section">
-        <h2 data-i18n="supportBugHeading">Bug-Report Guidance</h2>
-        <p data-i18n="supportBugIntro">When reporting a bug, please include:</p>
-        <ul>
-          <li data-i18n="supportBugItem1">Your browser and extension version.</li>
-          <li data-i18n="supportBugItem2">The steps to reproduce the issue.</li>
-          <li data-i18n="supportBugItem3">An example page or currency amount.</li>
-        </ul>
-      </section>
-    </article>
-
-    <div class="actions page-nav-actions">
-      <a class="btn btn-secondary" href="/" data-i18n="backHome">&larr; Back to Home</a>
-      <a class="btn btn-secondary" href="/privacy/quick-currency-converter/" data-i18n="qccPrivacyLink">Privacy Policy</a>
+      <div class="actions page-nav-actions">
+        <a class="btn btn-secondary" href="/" data-i18n="backHome">&larr; Back to Home</a>
+        <a class="btn btn-secondary" href="/privacy/quick-currency-converter/" data-i18n="qccPrivacyLink">Privacy Policy</a>
+      </div>
     </div>
   </main>
 
@@ -73,13 +84,14 @@
     <div class="container footer-inner">
       <ul class="footer-links" aria-label="Footer links" data-i18n-aria-label="footerAria">
         <li><a href="https://github.com/roddomr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://x.com/tacoweyyy" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://www.linkedin.com/in/rodolfomorelos/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         <li><a href="https://ko-fi.com/rodolfomorelos" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
-        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
         <li><a href="/support/" data-i18n="navSupport">Support</a></li>
+        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
       </ul>
       <p class="footer-note" data-i18n="footerNote">&copy; 2026 Rodolfo Morelos &middot; No cookies or trackers.</p>
     </div>
+    <div class="screentone-strip screentone-strip-footer" aria-hidden="true"></div>
   </footer>
 </body>
 </html>

@@ -7,7 +7,8 @@
     en: {
       skipToContent: "Skip to content",
       navAria: "Primary navigation",
-      navHome: "Home",
+      navProjects: "Projects",
+      navProfile: "Profile",
       navPrivacy: "Privacy",
       navSupport: "Support",
       langToggle: "Español",
@@ -18,18 +19,90 @@
       qccPrivacyLink: "Privacy Policy",
       qccSupportLink: "Support",
 
-      titleHome: "Rodolfo Morelos — Browser Extensions & Web Tools",
-      homeIntro: "I build browser extensions and small web tools.",
-      homeProjectsHeading: "Featured Project",
+      titleHome: "Rodolfo Morelos — Software Engineer & Indie Web Tools",
+      heroEyebrow: "Volume 01",
+      heroRole:
+        "Software Engineer · Tier 3 Technical Support & Indie Web Tools",
+      heroIntro:
+        "7 years building and supporting software with .NET, C#, and SQL Server. I create fast browser utilities and practical AI-assisted workflows. Bilingual in English and Spanish.",
+      badgeBilingual: "Bilingual EN/ES",
+      badgeRemote: "Remote",
+      badgeOpenSource: "Open Source",
+      obiText: "RODOLFO MORELOS · SOFTWARE ENGINEER & INDIE WEB TOOLS",
+
+      ch01Label: "Ch. 01",
       qccIconAlt: "Quick Currency Converter icon",
+      qccBadgeChrome: "Chrome Extension (Manifest V3)",
       qccStatus: "In review on Chrome Web Store",
       qccDescription:
-        "Highlight a currency amount on any webpage to convert it to your chosen currency.",
+        "Highlight or hover over a price on any webpage to convert it instantly to your chosen currency.",
+      qccFeat1: "Chrome Manifest V3 extension",
+      qccFeat2: "Instant conversion on hover or text selection",
+      qccFeat3: "Cached exchange rates (24–48h) with offline fallback",
+      qccFeat4: "English and Spanish support via chrome.i18n",
+      qccFeat5: "748 unit tests and 35 end-to-end tests",
+      qccHowHeading: "How it works",
+      qccStep1: "Highlight a price or amount on any webpage.",
+      qccStep2: "The extension detects the currency and converts it.",
+      qccStep3: "See the result in your chosen currency.",
       qccGithubLink: "View on GitHub",
-      homeLinksHeading: "Links",
-      linkGithubDesc: "Code and open-source projects",
-      linkXDesc: "Updates and short notes",
-      linkKofiDesc: "Support my work",
+      qccScreenshotAlt:
+        "Quick Currency Converter extension showing an inline price conversion popup on a webpage",
+      demoTitle: "Interactive preview",
+      demoPriceLabel: "Sample price",
+      demoTargetLabel: "Convert to",
+      demoResultLabel: "Result",
+      demoNote: "Example rates for this demo, not live rates.",
+
+      ch02Label: "Ch. 02",
+      upNextHeading: "Up Next",
+      upNextStatusDesign: "In design",
+      upNextItem1Title: "Personal Finance Dashboard",
+      upNextItem1Body:
+        "A clean, local-first web tool for tracking budgets, expenses, and recurring bills.",
+      upNextStatusQueued: "Queued",
+      upNextItem2Title: "WhatsApp Seller Catalog",
+      upNextItem2Body:
+        "A lightweight storefront builder for small sellers sharing product lists over WhatsApp.",
+      upNextCta: "Suggest an idea on GitHub",
+
+      ch03Label: "Ch. 03",
+      ch03Title: "Character Profile — Experience & Stack",
+      expHeading: "Experience",
+      exp1Role: "Technical Support Engineer, PaaS (Tier 3)",
+      exp1Meta: "Global B2B SaaS Platform · 2022–Present",
+      exp1Bullet1: "2,700+ support tickets resolved.",
+      exp1Bullet2: "3.9/4 customer satisfaction (15 of 16 top scores).",
+      exp1Bullet3:
+        "463 Azure DevOps work items, including 148 defects and bugs documented for engineering.",
+      exp1Bullet4:
+        "AI-assisted troubleshooting guides and Claude Code workflows that reduced team resolution time by 15%.",
+      exp2Role: "Backend Developer",
+      exp2Meta: "Oil & Gas Financial Systems · 2019–2021",
+      exp2Bullet1:
+        "Optimized SQL Server queries and EPPlus Excel exports, cutting report generation from hours to seconds.",
+      exp3Role: "Fullstack Developer",
+      exp3Meta: "Real Estate Web Platform · 2018",
+      exp3Bullet1:
+        "Rental-request workflows and a landing page with .NET MVC, SQL Server, HTML, CSS, and JavaScript.",
+      eduHeading: "Education",
+      eduDegree: "B.S. in Software Engineering",
+      stackHeading: "Stack & Stats",
+      stackSupportHeading: "Support & APIs",
+      stackSupportItems:
+        "Tier 2/3 Support · Root Cause Analysis · REST APIs · Postman · Swagger · Azure DevOps",
+      stackBackendHeading: "Backend & Data",
+      stackWebHeading: "Web & Cloud",
+      stackWebItems:
+        "JavaScript · HTML · CSS · Chrome Extensions (Manifest V3) · Azure · Linux · Python · Node.js · Playwright · GitHub Actions",
+      stackAiHeading: "AI Workflows",
+      stackAiItems:
+        "Cursor · Claude Code · Personal projects: custom agents and automations with Grok Bot",
+      offClockHeading: "Off the Clock",
+      offClockBody: "Anime & manga, Fatal Fury, and Riftbound.",
+      kofiHeading: "Connect & Support",
+      kofiBody:
+        "All tools here are free and open source. If one saves you time, you can support future releases on Ko-fi.",
 
       titlePrivacy:
         "Privacy Policy — Quick Currency Converter | Rodolfo Morelos",
@@ -50,6 +123,9 @@
       privacyNetworkBefore: "The only external network call is",
       privacyNetworkAfter:
         "from the background service worker, sending only the 3-letter base currency code. Selected text, page URL, cookies, and personal identifiers are not sent. The provider may still receive standard request metadata such as IP address and User-Agent.",
+      privacyProviderTermsBefore: "The",
+      privacyProviderTermsLink: "ExchangeRate-API terms",
+      privacyProviderTermsAfter: "apply to that exchange-rate request.",
       privacyLocalHeading: "Local Processing & Scripts",
       privacyLocalItem1:
         "Selected page text is processed locally in the page and is not uploaded.",
@@ -76,7 +152,8 @@
     es: {
       skipToContent: "Ir al contenido",
       navAria: "Navegación principal",
-      navHome: "Inicio",
+      navProjects: "Proyectos",
+      navProfile: "Perfil",
       navPrivacy: "Privacidad",
       navSupport: "Soporte",
       langToggle: "English",
@@ -88,19 +165,91 @@
       qccSupportLink: "Soporte",
 
       titleHome:
-        "Rodolfo Morelos — Extensiones de navegador y herramientas web",
-      homeIntro:
-        "Desarrollo extensiones de navegador y pequeñas herramientas web.",
-      homeProjectsHeading: "Proyecto destacado",
+        "Rodolfo Morelos — Ingeniero de Software y Herramientas Web",
+      heroEyebrow: "Volumen 01",
+      heroRole:
+        "Ingeniero de Software · Soporte Técnico Tier 3 y herramientas web independientes",
+      heroIntro:
+        "7 años creando y dando soporte a software con .NET, C# y SQL Server. Desarrollo utilidades rápidas para el navegador y flujos prácticos asistidos por IA. Bilingüe en inglés y español.",
+      badgeBilingual: "Bilingüe EN/ES",
+      badgeRemote: "Remoto",
+      badgeOpenSource: "Código abierto",
+      obiText: "RODOLFO MORELOS · INGENIERO DE SOFTWARE Y HERRAMIENTAS WEB",
+
+      ch01Label: "Cap. 01",
       qccIconAlt: "Ícono de Quick Currency Converter",
+      qccBadgeChrome: "Extensión de Chrome (Manifest V3)",
       qccStatus: "En revisión en Chrome Web Store",
       qccDescription:
-        "Resalta un monto en cualquier página web para convertirlo a tu moneda elegida.",
+        "Resalta o pasa el cursor sobre un precio en cualquier página web para convertirlo al instante a tu moneda elegida.",
+      qccFeat1: "Extensión de Chrome con Manifest V3",
+      qccFeat2: "Conversión instantánea al pasar el cursor o seleccionar texto",
+      qccFeat3: "Tasas de cambio en caché (24–48 h) con respaldo sin conexión",
+      qccFeat4: "Soporte en inglés y español mediante chrome.i18n",
+      qccFeat5: "748 pruebas unitarias y 35 pruebas end-to-end",
+      qccHowHeading: "Cómo funciona",
+      qccStep1: "Resalta un precio o monto en cualquier página web.",
+      qccStep2: "La extensión detecta la moneda y la convierte.",
+      qccStep3: "Mira el resultado en tu moneda elegida.",
       qccGithubLink: "Ver en GitHub",
-      homeLinksHeading: "Enlaces",
-      linkGithubDesc: "Código y proyectos de código abierto",
-      linkXDesc: "Actualizaciones y notas breves",
-      linkKofiDesc: "Apoya mi trabajo",
+      qccScreenshotAlt:
+        "Extensión Quick Currency Converter mostrando un recuadro emergente con la conversión de precio en una página web",
+      demoTitle: "Vista previa interactiva",
+      demoPriceLabel: "Precio de ejemplo",
+      demoTargetLabel: "Convertir a",
+      demoResultLabel: "Resultado",
+      demoNote: "Tasas de ejemplo para esta demo, no son tasas en vivo.",
+
+      ch02Label: "Cap. 02",
+      upNextHeading: "Próximamente",
+      upNextStatusDesign: "En diseño",
+      upNextItem1Title: "Panel de finanzas personales",
+      upNextItem1Body:
+        "Una herramienta web limpia y local para llevar el control de presupuestos, gastos y pagos recurrentes.",
+      upNextStatusQueued: "En cola",
+      upNextItem2Title: "Catálogo para vendedores de WhatsApp",
+      upNextItem2Body:
+        "Un generador ligero de catálogos para pequeños vendedores que comparten listas de productos por WhatsApp.",
+      upNextCta: "Sugerir una idea en GitHub",
+
+      ch03Label: "Cap. 03",
+      ch03Title: "Ficha de personaje — Experiencia y stack",
+      expHeading: "Experiencia",
+      exp1Role: "Ingeniero de Soporte Técnico, PaaS (Tier 3)",
+      exp1Meta: "Plataforma SaaS B2B global · 2022–Presente",
+      exp1Bullet1: "Más de 2,700 tickets de soporte resueltos.",
+      exp1Bullet2:
+        "3.9/4 en satisfacción del cliente (15 de 16 calificaciones máximas).",
+      exp1Bullet3:
+        "463 elementos de trabajo en Azure DevOps, incluidos 148 defectos y errores documentados para ingeniería.",
+      exp1Bullet4:
+        "Guías de diagnóstico asistidas por IA y flujos con Claude Code que redujeron en 15% el tiempo de resolución del equipo.",
+      exp2Role: "Desarrollador Backend",
+      exp2Meta: "Sistemas financieros de petróleo y gas · 2019–2021",
+      exp2Bullet1:
+        "Optimización de consultas en SQL Server y exportaciones de Excel con EPPlus, reduciendo la generación de reportes de horas a segundos.",
+      exp3Role: "Desarrollador Fullstack",
+      exp3Meta: "Plataforma web inmobiliaria · 2018",
+      exp3Bullet1:
+        "Flujos de solicitudes de renta y landing page con .NET MVC, SQL Server, HTML, CSS y JavaScript.",
+      eduHeading: "Educación",
+      eduDegree: "Ingeniería en Software",
+      stackHeading: "Stack y habilidades",
+      stackSupportHeading: "Soporte y APIs",
+      stackSupportItems:
+        "Soporte Tier 2/3 · Análisis de causa raíz · APIs REST · Postman · Swagger · Azure DevOps",
+      stackBackendHeading: "Backend y datos",
+      stackWebHeading: "Web y nube",
+      stackWebItems:
+        "JavaScript · HTML · CSS · Extensiones de Chrome (Manifest V3) · Azure · Linux · Python · Node.js · Playwright · GitHub Actions",
+      stackAiHeading: "Flujos con IA",
+      stackAiItems:
+        "Cursor · Claude Code · Proyectos personales: agentes propios y automatizaciones con Grok Bot",
+      offClockHeading: "Fuera de horario",
+      offClockBody: "Anime y manga, Fatal Fury y Riftbound.",
+      kofiHeading: "Enlaces y apoyo",
+      kofiBody:
+        "Todas las herramientas aquí son gratuitas y de código abierto. Si alguna te ahorra tiempo, puedes apoyar futuros lanzamientos en Ko-fi.",
 
       titlePrivacy:
         "Política de privacidad — Quick Currency Converter | Rodolfo Morelos",
@@ -122,6 +271,10 @@
       privacyNetworkBefore: "La única llamada de red externa es",
       privacyNetworkAfter:
         "desde el service worker en segundo plano, enviando únicamente el código de 3 letras de la moneda base. No se envían el texto seleccionado, la URL de la página, las cookies ni identificadores personales. El proveedor aún puede recibir metadatos estándar de la solicitud, como la dirección IP y el User-Agent.",
+      privacyProviderTermsBefore: "Los",
+      privacyProviderTermsLink: "términos de ExchangeRate-API",
+      privacyProviderTermsAfter:
+        "se aplican a esa solicitud de tasas de cambio.",
       privacyLocalHeading: "Procesamiento local y scripts",
       privacyLocalItem1:
         "El texto seleccionado en la página se procesa localmente en la página y no se sube a ningún servidor.",
@@ -207,6 +360,14 @@
       if (Object.prototype.hasOwnProperty.call(dict, ariaKey)) {
         ariaEl.setAttribute("aria-label", dict[ariaKey]);
       }
+    }
+
+    try {
+      document.dispatchEvent(
+        new CustomEvent("site:langchange", { detail: { lang: safeLang } })
+      );
+    } catch (_) {
+      // Ignore if CustomEvent is unavailable
     }
 
     return safeLang;
