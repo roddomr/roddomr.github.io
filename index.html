@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n-title="titleHome">Rodolfo Morelos — Browser Extensions &amp; Web Tools</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/i18n.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="/">Rodolfo Morelos</a>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria-label="navAria">
+          <a href="/" aria-current="page" data-i18n="navHome">Home</a>
+          <a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a>
+          <a href="/support/" data-i18n="navSupport">Support</a>
+        </nav>
+        <button
+          type="button"
+          id="lang-toggle"
+          class="lang-toggle"
+          hidden
+          data-i18n="langToggle"
+          data-i18n-aria-label="langToggleAria"
+          aria-label="Switch language to Spanish"
+        >Español</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <h1>Rodolfo Morelos</h1>
+      <p class="lead" data-i18n="homeIntro">I build browser extensions and small web tools.</p>
+    </section>
+
+    <section class="section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-label" data-i18n="homeProjectsHeading">Featured Project</h2>
+      <article class="card">
+        <div class="project-header">
+          <img
+            src="/assets/qcc-icon.png"
+            alt="Quick Currency Converter icon"
+            width="56"
+            height="56"
+            class="project-icon"
+            data-i18n-alt="qccIconAlt"
+          >
+          <div class="project-meta">
+            <h3>Quick Currency Converter</h3>
+            <!-- Swap this span for a Chrome Web Store link once published -->
+            <span class="status" data-i18n="qccStatus">In review on Chrome Web Store</span>
+          </div>
+        </div>
+        <p class="project-description" data-i18n="qccDescription">Highlight a currency amount on any webpage to convert it to your chosen currency.</p>
+        <div class="actions">
+          <a
+            class="btn btn-primary"
+            href="https://github.com/roddomr/quick-currency-converter"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="qccGithubLink"
+          >View on GitHub</a>
+          <a
+            class="btn btn-secondary"
+            href="/privacy/quick-currency-converter/"
+            data-i18n="qccPrivacyLink"
+          >Privacy Policy</a>
+          <a
+            class="btn btn-secondary"
+            href="/support/"
+            data-i18n="qccSupportLink"
+          >Support</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="links-heading">
+      <h2 id="links-heading" class="section-label" data-i18n="homeLinksHeading">Links</h2>
+      <div class="link-grid">
+        <a
+          class="link-card"
+          href="https://github.com/roddomr"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-card-title">GitHub</span>
+          <span class="link-card-desc" data-i18n="linkGithubDesc">Code and open-source projects</span>
+        </a>
+        <a
+          class="link-card"
+          href="https://x.com/tacoweyyy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-card-title">X</span>
+          <span class="link-card-desc" data-i18n="linkXDesc">Updates and short notes</span>
+        </a>
+        <a
+          class="link-card"
+          href="https://ko-fi.com/rodolfomorelos"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="link-card-title">Ko-fi</span>
+          <span class="link-card-desc" data-i18n="linkKofiDesc">Support my work</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <ul class="footer-links" aria-label="Footer links" data-i18n-aria-label="footerAria">
+        <li><a href="https://github.com/roddomr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://x.com/tacoweyyy" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://ko-fi.com/rodolfomorelos" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
+        <li><a href="/privacy/quick-currency-converter/" data-i18n="navPrivacy">Privacy</a></li>
+        <li><a href="/support/" data-i18n="navSupport">Support</a></li>
+      </ul>
+      <p class="footer-note" data-i18n="footerNote">&copy; 2026 Rodolfo Morelos &middot; No cookies or trackers.</p>
+    </div>
+  </footer>
+</body>
+</html>
