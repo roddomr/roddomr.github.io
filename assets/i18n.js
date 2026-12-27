@@ -99,7 +99,8 @@
       stackAiItems:
         "Cursor · Claude Code · Personal projects: custom agents and automations with Grok Bot",
       offClockHeading: "Off the Clock",
-      offClockBody: "Anime & manga, Fatal Fury, and Riftbound.",
+      offClockBody:
+        "Anime, Fatal Fury, Valorant, League of Legends, Riftbound, esports, and learning about tech & AI.",
       kofiHeading: "Connect & Support",
       kofiBody:
         "All tools here are free and open source. If one saves you time, you can support future releases on Ko-fi.",
@@ -246,7 +247,8 @@
       stackAiItems:
         "Cursor · Claude Code · Proyectos personales: agentes propios y automatizaciones con Grok Bot",
       offClockHeading: "Fuera de horario",
-      offClockBody: "Anime y manga, Fatal Fury y Riftbound.",
+      offClockBody:
+        "Anime, Fatal Fury, Valorant, League of Legends, Riftbound, esports y aprender sobre tecnología e IA.",
       kofiHeading: "Enlaces y apoyo",
       kofiBody:
         "Todas las herramientas aquí son gratuitas y de código abierto. Si alguna te ahorra tiempo, puedes apoyar futuros lanzamientos en Ko-fi.",

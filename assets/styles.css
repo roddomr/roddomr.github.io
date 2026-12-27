@@ -1546,3 +1546,101 @@ code {
     padding: 0.5rem 0.75rem;
   }
 }
+
+/* Subtle Manga Panel Reveal (Progressive Enhancement) */
+
+html.js-motion body,
+html.js-motion main {
+  overflow-x: clip;
+}
+
+html.js-motion .hero-section .cover-panel,
+html.js-motion section.section,
+html.js-motion .page-banner,
+html.js-motion .prose-card {
+  transform-origin: left center;
+  transition: opacity 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.js-motion .hero-section .cover-panel:not(.is-revealed),
+html.js-motion section.section:not(.is-revealed),
+html.js-motion .page-banner:not(.is-revealed),
+html.js-motion .prose-card:not(.is-revealed) {
+  opacity: 0;
+  transform: perspective(1200px) rotateY(-4deg) translateY(14px);
+}
+
+html.js-motion .hero-section .cover-panel.is-revealed,
+html.js-motion section.section.is-revealed,
+html.js-motion .page-banner.is-revealed,
+html.js-motion .prose-card.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+html.js-motion .up-next-grid .mini-panel {
+  transform-origin: left center;
+  transition: opacity 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.js-motion .up-next-grid .mini-panel:nth-child(2) {
+  transition-delay: 90ms;
+}
+
+html.js-motion section.section:not(.is-revealed) .up-next-grid .mini-panel {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+html.js-motion section.section.is-revealed .up-next-grid .mini-panel {
+  opacity: 1;
+  transform: none;
+}
+
+html.js-motion .chapter-header,
+html.js-motion .page-banner {
+  position: relative;
+}
+
+html.js-motion .chapter-header::before,
+html.js-motion .page-banner::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background-color: var(--hanko);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+  z-index: 2;
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+}
+
+html.js-motion section.section.is-revealed .chapter-header::before,
+html.js-motion .page-banner.is-revealed::before {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-motion .hero-section .cover-panel,
+  html.js-motion section.section,
+  html.js-motion .page-banner,
+  html.js-motion .prose-card,
+  html.js-motion .up-next-grid .mini-panel {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  html.js-motion .chapter-header::before,
+  html.js-motion .page-banner::before {
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

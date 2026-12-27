@@ -18,6 +18,7 @@ Built with pure vanilla HTML, CSS, and JavaScript in a **Manga puro (tankōbon)*
 - `assets/styles.css` — Shared Manga puro stylesheet
 - `assets/i18n.js` — EN/ES dictionaries and language toggle logic
 - `assets/demo.js` — Interactive static-rate mini-demo for Quick Currency Converter (no network calls)
+- `assets/motion.js` — Optional subtle manga panel reveal on scroll (progressive enhancement; disabled for reduced motion and without JS)
 - `assets/qcc-icon.png` — Quick Currency Converter icon
 - `assets/qcc-screenshot.png` — Quick Currency Converter Chrome Web Store screenshot (1280×800)
 - `assets/favicon.png` — Site favicon
